@@ -18,6 +18,7 @@ const config = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  basePath: "/v5",
 };
 
 const withBundleAnalyzer = analyze({
